@@ -1,0 +1,14 @@
+[window]
+padding = { x = 10, y = 10 }
+decorations = "Full"
+
+[font]
+size = 12
+normal = { family = "Microsoft YaHei" }
+
+[shell]
+program = "powershell.exe"
+
+[keybindings]
+# 关闭终端使用 Ctrl+Shift+W (避免与 Ctrl+C 冲突)
+{ key = "W", mods = "Control|Shift", action = "Quit" }

@@ -1,0 +1,44 @@
+# ============ 独立项目仓库（各自有 .git，不嵌套） ============
+open-design/
+personal-site/
+personal-site-html/
+personal-site-v1-backup/
+personal-site-v2/
+personal-website/
+doubao-exporter/
+dogtunnel-site/
+opencode/
+opendesign/
+Mimo/
+workbuddy/
+
+# ============ 临时/构建产物 ============
+__pycache__/
+*.pyc
+*.pyo
+.tmp/
+dist/
+build/
+
+# ============ 大文件/二进制 ============
+*.exe
+Alacritty-v0.17.0-portable.exe
+
+# ============ 敏感文件 ============
+.env
+.env.local
+*.secret
+credentials.json
+
+# ============ 系统/编辑器 ============
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ============ CodeBuddy 会话数据 ============
+.codebuddy/projects/
+.codebuddy/sessions/

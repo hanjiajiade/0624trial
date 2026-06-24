@@ -1,0 +1,12 @@
+{
+  "backupEnabled": true,
+  "backupPath": "E:\\Alacritty\\.opencode\\backups\\对话日志",
+  "backupFormat": "markdown",
+  "autoBackup": true,
+  "backupOnNewChat": true,
+  "backupOnEachMessage": false,
+  "backupOnEndOfChat": true,
+  "maxHistorySize": 1000,
+  "currentChatId": null,
+  "currentChatFile": null
+}

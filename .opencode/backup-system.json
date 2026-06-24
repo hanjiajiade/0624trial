@@ -1,0 +1,33 @@
+{
+  "system": {
+    "name": "Auto Backup",
+    "description": "自动备份 OpenCode 对话到本地"
+  },
+  "triggers": [
+    {
+      "event": "chat.end",
+      "action": "backup"
+    },
+    {
+      "event": "message.complete",
+      "action": "backup"
+    }
+  ],
+  "settings": {
+    "enabled": true,
+    "mode": "auto",
+    "backupDir": "E:\\Alacritty\\.opencode\\backups\\对话日志",
+    "format": "markdown",
+    "maxHistorySize": 1000,
+    "includeTimestamp": true,
+    "compression": false
+  },
+  "commands": {
+    "start": ".opencode\\auto-backup.ps1 -Mode auto",
+    "stop": "Stop-Process -Name PowerShell -Id (Get-Content .opencode\\.backup-guard.json | ConvertFrom-Json).ProcessId",
+    "backup": ".opencode\\auto-backup.ps1 -Mode manual",
+    "list": ".opencode\\auto-backup.ps1 -Mode list",
+    "stats": ".opencode\\auto-backup.ps1 -Mode stats",
+    "cleanup": ".opencode\\auto-backup.ps1 -Mode cleanup"
+  }
+}
